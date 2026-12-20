@@ -92,6 +92,8 @@ def archive(proceedings, conferences, stage=zen.DEV, num_cpus=-2, verbose=0):
 if __name__ == '__main__':
     import logging
     logging.basicConfig(level=logging.DEBUG)
+    # urllib3 debug lines print request URLs, which carry the Zenodo access token.
+    logging.getLogger("urllib3").setLevel(logging.WARNING)
     parser = argparse.ArgumentParser(description=__doc__)
 
     # Inputs
