@@ -250,6 +250,20 @@ def get(zid, stage=DEV):
 
 
 @verify_token
+def delete_draft(zid, stage=DEV):
+    '''Delete an unpublished deposition (draft). Zenodo refuses this for
+    published records, so it can never remove a minted DOI.'''
+    resp = requests.delete(
+        "{host}/api/deposit/depositions/{zid}"
+        "?access_token={token}".format(zid=zid,
+                                       token=TOKENS[stage],
+                                       host=HOSTS[stage]))
+    if resp.status_code >= 300:
+        raise ZenodoApiError(f"Could not delete draft {zid} ({resp.status_code})")
+    return True
+
+
+@verify_token
 def list_items(stage=DEV):
     resp = requests.get(
         "{host}/api/deposit/depositions/?access_token={token}"
