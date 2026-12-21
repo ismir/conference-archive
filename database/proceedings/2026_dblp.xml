@@ -1,0 +1,1316 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE dblpsubmission SYSTEM "https://dblp.org/xml/subm/dblpsubmission.dtd">
+<dblpsubmission>
+    <proceedings>
+        <key>ismir2026</key>
+        <editor>Kaustuv Kanti Ganguli</editor>
+        <editor>Carlos Guedes</editor>
+        <editor>Gus Xia</editor>
+        <editor>Vinoo Alluri</editor>
+        <editor>Juan Pablo Bello</editor>
+        <editor>Shuqi Dai</editor>
+        <editor>Zhiyao Duan</editor>
+        <editor>Ajay Srinivasamurthy</editor>
+        <editor>Jingwei Zhao</editor>
+        <title>Proceedings of the 27th International Society for Music Information Retrieval Conference</title>
+        <publisher>ISMIR</publisher>
+        <year>2026</year>
+        <isbn>978-1-7327299-6-4</isbn>
+        <doi>10.5281/zenodo.25470105</doi>
+        <conf>
+            <acronym>ISMIR 2026</acronym>
+            <number>27</number>
+            <location>Abu Dhabi, United Arab Emirates and Online</location>
+            <date>November 8-12, 2026</date>
+            <url>https://ismir2026.ismir.net</url>
+        </conf>
+        <series>
+            <key>ismir</key>
+            <title>International Society for Music Information Retrieval Conference</title>
+            <number>27</number>
+        </series>
+        <toc>
+            <publ>
+                <author>Jingwei Zhao</author>
+                <author>Gus Xia</author>
+                <author>Ziyu Wang</author>
+                <author>Ye Wang</author>
+                <title>Learning Music Style for Piano Arrangement Through Cross-Modal Bootstrapping</title>
+                <pages>21-29</pages>
+                <doi>10.5281/zenodo.25465950</doi>
+            </publ>
+            <publ>
+                <author>Yu Sugimoto</author>
+                <author>Ryo Nishikimi</author>
+                <author>Eita Nakamura</author>
+                <title>Dual-Time Representation Framework for Interactive Music Transcription</title>
+                <pages>30-37</pages>
+                <doi>10.5281/zenodo.25465956</doi>
+            </publ>
+            <publ>
+                <author>Jianhuai Hu</author>
+                <author>Yashan Wang</author>
+                <author>Shangda Wu</author>
+                <author>Zhancheng Guo</author>
+                <author>Shijie Liang</author>
+                <author>Wuna Meng</author>
+                <author>Chuanqi Yang</author>
+                <author>Xiaobing Li</author>
+                <author>Feng Yu</author>
+                <author>Maosong Sun</author>
+                <title>TUTTI: Toward generalizable audio-to-score transcription via fully synthesized data</title>
+                <pages>38-45</pages>
+                <doi>10.5281/zenodo.25465959</doi>
+            </publ>
+            <publ>
+                <author>Tianyu Gao</author>
+                <author>Shuqi Dai</author>
+                <author>Roger B. Dannenberg</author>
+                <author>Zhiyong Huang</author>
+                <author>Jin Song Dong</author>
+                <author>Jocelyn Dueck</author>
+                <title>Learning to Sing with Your Own Voice: Designing and Evaluating Generative AI-Assisted Vocal Coaching</title>
+                <pages>46-54</pages>
+                <doi>10.5281/zenodo.25465963</doi>
+            </publ>
+            <publ>
+                <author>Hayoon Kim</author>
+                <author>Kyogu Lee</author>
+                <title>Vocal Music under Phoneme-Conditional Analysis</title>
+                <pages>55-63</pages>
+                <doi>10.5281/zenodo.25465970</doi>
+            </publ>
+            <publ>
+                <author>Li Su</author>
+                <title>Pitch Estimation and Vocal Melody Extraction with Self-supervised Phase Comparators</title>
+                <pages>64-72</pages>
+                <doi>10.5281/zenodo.25465972</doi>
+            </publ>
+            <publ>
+                <author>Baisen Wang</author>
+                <author>Chenxi Bao</author>
+                <author>Qisong Han</author>
+                <title>Real-Time Interactive Music Generation via Training-Data-Free Streaming Consistency Distillation</title>
+                <pages>73-80</pages>
+                <doi>10.5281/zenodo.25465976</doi>
+            </publ>
+            <publ>
+                <author>Kanako Suzuki</author>
+                <author>Kosetsu Tsukuda</author>
+                <author>Takayuki Nakatsuka</author>
+                <author>Kento Watanabe</author>
+                <author>Tomoyasu Nakano</author>
+                <author>Masataka Goto</author>
+                <author>Keitaro Tanaka</author>
+                <author>Shigeo Morishima</author>
+                <title>Toward Song Exploration Without Listening Through Lyrics-Derived Linguistic Information</title>
+                <pages>81-88</pages>
+                <doi>10.5281/zenodo.25465978</doi>
+            </publ>
+            <publ>
+                <author>Ganghui Ru</author>
+                <author>Yi Yu</author>
+                <author>Wei Li</author>
+                <title>FMANet: Efficient and Lightweight Beat Tracking via Fourier Modulation Attention</title>
+                <pages>89-96</pages>
+                <doi>10.5281/zenodo.25465980</doi>
+            </publ>
+            <publ>
+                <author>Hendrik Vincent Koops</author>
+                <author>Hao Hao Tan</author>
+                <author>Elio Quinton</author>
+                <title>On the Geometry of Music Bandwidth Extension in Latent Spaces of Audio Codecs</title>
+                <pages>97-104</pages>
+                <doi>10.5281/zenodo.25465982</doi>
+            </publ>
+            <publ>
+                <author>Yen-Tung Yeh</author>
+                <author>Chung-Jui Chan</author>
+                <author>Yun-Ning (Amy) Hung</author>
+                <author>Yi-Hsuan Yang</author>
+                <title>Rethinking Automatic Music Mixing as Sequential Stem Blending</title>
+                <pages>107-114</pages>
+                <doi>10.5281/zenodo.25465984</doi>
+            </publ>
+            <publ>
+                <author>Yishan Lv</author>
+                <author>Jing Luo</author>
+                <author>Boyuan Ju</author>
+                <author>Yang Zhang</author>
+                <author>Xinda Wu</author>
+                <author>Bo Yuan</author>
+                <author>Xinyu Yang</author>
+                <title>Song Aesthetics Evaluation with Multi-Stem Attention and Hierarchical Uncertainty Modeling</title>
+                <pages>115-122</pages>
+                <doi>10.5281/zenodo.25465989</doi>
+            </publ>
+            <publ>
+                <author>Sungho Lee</author>
+                <author>Marco A. Martínez-Ramírez</author>
+                <author>Junghyun Koo</author>
+                <author>Wei-Hsiang Liao</author>
+                <author>Kyogu Lee</author>
+                <author>Yuki Mitsufuji</author>
+                <title>Exploring the Design Space of Representation Learning for Audio Transformations</title>
+                <pages>123-131</pages>
+                <doi>10.5281/zenodo.25465993</doi>
+            </publ>
+            <publ>
+                <author>Ziyue Kang</author>
+                <author>Nan Nan</author>
+                <author>Chenhao Lin</author>
+                <author>Xiaohong Guan</author>
+                <title>UOT-IR: Structured Routing of High-Polyphony Symbolic Music into Fixed-Budget Representations</title>
+                <pages>132-139</pages>
+                <doi>10.5281/zenodo.25465996</doi>
+            </publ>
+            <publ>
+                <author>Sangheon Park</author>
+                <author>Claire Arthur</author>
+                <title>From Prompting to Describing: A Cross-Cultural Study of Language for AI-Generated Music</title>
+                <pages>140-147</pages>
+                <doi>10.5281/zenodo.25466001</doi>
+            </publ>
+            <publ>
+                <author>Hyemi Kim</author>
+                <author>Jiyun Park</author>
+                <author>Juhan Nam</author>
+                <title>Phase-Based Onset Enhancement for Piano Transcription in Ensemble Settings</title>
+                <pages>148-155</pages>
+                <doi>10.5281/zenodo.25466004</doi>
+            </publ>
+            <publ>
+                <author>Kosetsu Tsukuda</author>
+                <author>Keisuke Ishida</author>
+                <author>Masahiro Hamasaki</author>
+                <author>Masataka Goto</author>
+                <title>Online Music Concerts Leveraging Existing Music Videos: A Case Study on a Music Web Service</title>
+                <pages>156-163</pages>
+                <doi>10.5281/zenodo.25466007</doi>
+            </publ>
+            <publ>
+                <author>Sunan Zou</author>
+                <author>Zhe Zhang</author>
+                <author>Yigitcan Özer</author>
+                <author>Guojie Luo</author>
+                <author>Junichi Yamagishi</author>
+                <title>VioLM: A Neural Language Model for Violin Synthesis with Articulation</title>
+                <pages>164-172</pages>
+                <doi>10.5281/zenodo.25466012</doi>
+            </publ>
+            <publ>
+                <author>Yizhou Zhang</author>
+                <author>Wangjin Zhou</author>
+                <author>Yi Zhao</author>
+                <author>Wei Tan</author>
+                <author>Keisuke Imoto</author>
+                <author>Zhi Gong</author>
+                <title>Genre Bias or Aesthetic Perception? Identifying and Mitigating Shortcut Learning in Music Evaluation</title>
+                <pages>173-179</pages>
+                <doi>10.5281/zenodo.25466014</doi>
+            </publ>
+            <publ>
+                <author>Danbinaerin Han</author>
+                <author>Wonil Kim</author>
+                <author>Seah Hong</author>
+                <author>Dongjoo Moon</author>
+                <author>Jaeok Lee</author>
+                <author>Jongpil Lee</author>
+                <author>Chaewon Kim</author>
+                <author>Juhan Nam</author>
+                <title>Gugak-VocalSet: A Multi-Genre Studio-Quality Dataset of Korean Traditional Singing with Sigimsae Annotations</title>
+                <pages>180-187</pages>
+                <doi>10.5281/zenodo.25466017</doi>
+            </publ>
+            <publ>
+                <author>Francesco Foscarin</author>
+                <author>Filip Korzeniowski</author>
+                <author>Richard Vogl</author>
+                <title>Masked Diffusion Enables Coherent Beat Tracking</title>
+                <pages>191-198</pages>
+                <doi>10.5281/zenodo.25466019</doi>
+            </publ>
+            <publ>
+                <author>Simon Rouard</author>
+                <author>Michael Krause</author>
+                <author>Axel Roebel</author>
+                <author>Carl-Johann Simon-Gabriel</author>
+                <author>Alexandre Défossez</author>
+                <title>MuScriptor: An Open Model for Multi-Instrument Music Transcription</title>
+                <pages>199-206</pages>
+                <doi>10.5281/zenodo.25466021</doi>
+            </publ>
+            <publ>
+                <author>Ben Maman</author>
+                <author>Andreas Brendel</author>
+                <author>Meinard Müller</author>
+                <title>Pitch Shifting via Semantic Transformations in a Shared Audio-Symbolic Latent Space</title>
+                <pages>207-214</pages>
+                <doi>10.5281/zenodo.25466025</doi>
+            </publ>
+            <publ>
+                <author>Simon Hachmeier</author>
+                <author>R. Oguz Araz</author>
+                <author>Dmitry Bogdanov</author>
+                <author>Robert Jäschke</author>
+                <author>Xavier Serra</author>
+                <title>Towards Robust Version Identification in the Wild: A Dataset, Benchmark, and Fine-Tuning Study</title>
+                <pages>215-222</pages>
+                <doi>10.5281/zenodo.25466034</doi>
+            </publ>
+            <publ>
+                <author>Enric Gusó</author>
+                <author>Xavier Serra</author>
+                <title>CrowdioSet and PaRIRset: Two Datasets Towards Live Music Source Separation</title>
+                <pages>223-230</pages>
+                <doi>10.5281/zenodo.25466038</doi>
+            </publ>
+            <publ>
+                <author>Elvio Cipollone</author>
+                <author>Francesco Cipollone</author>
+                <title>Prima la Musica! Musically-Informed Symbolic Features for Section Boundary Detection in MIDI</title>
+                <pages>231-237</pages>
+                <doi>10.5281/zenodo.25466042</doi>
+            </publ>
+            <publ>
+                <author>Hugo Scheithauer</author>
+                <author>Thibault Clérice</author>
+                <author>Gonzalo Romero-García</author>
+                <title>The Debussy Dataset: Evaluating Optical Music Recognition on Modern Staff Notation Manuscripts</title>
+                <pages>238-246</pages>
+                <doi>10.5281/zenodo.25466044</doi>
+            </publ>
+            <publ>
+                <author>Ben Hayes</author>
+                <title>Off-Manifold Robustness in Synthesizer Inversion with Joint Distribution Flow Matching</title>
+                <pages>247-254</pages>
+                <doi>10.5281/zenodo.25466046</doi>
+            </publ>
+            <publ>
+                <author>Mickaël Zehren</author>
+                <author>Marco Alunno</author>
+                <author>Paolo Bientinesi</author>
+                <title>Analyzing and Reducing the Synthetic-to-Real Transfer Gap in Music Information Retrieval: The Task of Automatic Drum Transcription</title>
+                <pages>255-262</pages>
+                <doi>10.5281/zenodo.25466048</doi>
+            </publ>
+            <publ>
+                <author>Julien Guinot</author>
+                <author>Alain Riou</author>
+                <author>Elio Quinton</author>
+                <author>György Fazekas</author>
+                <title>Steering Dense Music Retrieval With Open-Vocabulary Concept Discovery</title>
+                <pages>263-270</pages>
+                <doi>10.5281/zenodo.25466055</doi>
+            </publ>
+            <publ>
+                <author>Yonghyun Kim</author>
+                <author>Hoyeol Sohn</author>
+                <author>Juhan Nam</author>
+                <author>Alexander Lerch</author>
+                <title>Multi-Task Multi-Frame Visual Piano Transcription</title>
+                <pages>273-279</pages>
+                <doi>10.5281/zenodo.25466058</doi>
+            </publ>
+            <publ>
+                <author>Aleksandra Teng Ma</author>
+                <author>Anthony Cammarota</author>
+                <author>Jiayi Wang</author>
+                <author>Alexandria Smith</author>
+                <author>Cheng-Zhi Anna Huang</author>
+                <author>Jeffrey Albert</author>
+                <author>Alexander Lerch</author>
+                <title>H2H Music Improv: A Communication Model and Audio-Visual Dataset for Music Improvisation</title>
+                <pages>280-286</pages>
+                <doi>10.5281/zenodo.25466060</doi>
+            </publ>
+            <publ>
+                <author>Yining Yang</author>
+                <author>Ruogu Chen</author>
+                <author>Jie Han</author>
+                <title>CODA: Cascaded Online Discontinuity-Aware Alignment for Real-Time Image-Based Score Following</title>
+                <pages>287-294</pages>
+                <doi>10.5281/zenodo.25466067</doi>
+            </publ>
+            <publ>
+                <author>Tornike Karchkhadze</author>
+                <author>Mohammad Rasool Izadi</author>
+                <author>Shuo Zhang</author>
+                <author>Shlomo Dubnov</author>
+                <title>Improving Music Source Separation with Diffusion and Consistency Refinement</title>
+                <pages>295-303</pages>
+                <doi>10.5281/zenodo.25466071</doi>
+            </publ>
+            <publ>
+                <author>Xiaosha Li</author>
+                <author>Chun Liu</author>
+                <author>Ziyu Wang</author>
+                <title>Do Music Generative Models Understand Musical Qualities? Automatic Music Evaluation with Model-Intrinsic Signals</title>
+                <pages>304-311</pages>
+                <doi>10.5281/zenodo.25466073</doi>
+            </publ>
+            <publ>
+                <author>Annie Chu</author>
+                <author>Hugo Flores García</author>
+                <author>Johannes Imort</author>
+                <author>Oriol Nieto</author>
+                <author>Bryan Pardo</author>
+                <author>Jordan Rudess</author>
+                <author>Prem Seetharaman</author>
+                <author>Justin Salamon</author>
+                <title>Smorph: Playable Sound Morphing with Diffusion Models</title>
+                <pages>312-319</pages>
+                <doi>10.5281/zenodo.25466075</doi>
+            </publ>
+            <publ>
+                <author>Qixin Deng</author>
+                <author>Bryan Pardo</author>
+                <author>Thrasyvoulos N. Pappas</author>
+                <title>Do Joint Language-Audio Embeddings Encode Perceptual Timbre Semantics?</title>
+                <pages>320-325</pages>
+                <doi>10.5281/zenodo.25466085</doi>
+            </publ>
+            <publ>
+                <author>Daniel Chenyu Lin</author>
+                <author>Michael Freeman</author>
+                <author>John Thickstun</author>
+                <title>Assessing Factual Music Comprehension in Large Audio Language Models</title>
+                <pages>326-333</pages>
+                <doi>10.5281/zenodo.25466087</doi>
+            </publ>
+            <publ>
+                <author>Richa Namballa</author>
+                <author>Magdalena Fuentes</author>
+                <title>Spacing Out: On the Reliability of Binaural Music Source Separation Metrics</title>
+                <pages>334-341</pages>
+                <doi>10.5281/zenodo.25466089</doi>
+            </publ>
+            <publ>
+                <author>Irmak Bukey</author>
+                <author>Zachary Novack</author>
+                <author>Jongmin Jung</author>
+                <author>Dasaem Jeong</author>
+                <author>Chris Donahue</author>
+                <title>Local Multimodal Music Alignment from Global Supervision</title>
+                <pages>342-349</pages>
+                <doi>10.5281/zenodo.25466091</doi>
+            </publ>
+            <publ>
+                <author>Andrea Poltronieri</author>
+                <author>Matteo Spanio</author>
+                <author>Simone Chieppa</author>
+                <author>Xavier Serra</author>
+                <author>Martín Rocamora</author>
+                <title>Does Notation Matter? MusicXML Tokenisation for Symbolic Music Generation and Understanding</title>
+                <pages>353-361</pages>
+                <doi>10.5281/zenodo.25466093</doi>
+            </publ>
+            <publ>
+                <author>Jun-You Wang</author>
+                <author>Hsuan Yu Chen</author>
+                <title>Music Genre Classification Using Audio and Automatically Transcribed Lyrics</title>
+                <pages>362-370</pages>
+                <doi>10.5281/zenodo.25466097</doi>
+            </publ>
+            <publ>
+                <author>Taemin Cho</author>
+                <author>Hector Martel</author>
+                <author>Enyan Koh</author>
+                <title>BARS: Beat-Adaptive Rap Synthesis via Flow Matching</title>
+                <pages>371-378</pages>
+                <doi>10.5281/zenodo.25466101</doi>
+            </publ>
+            <publ>
+                <author>Taein Song</author>
+                <author>Hyunjae Kim</author>
+                <author>Kyung Myun Lee</author>
+                <title>Musical Emotion under Cochlear Implant Listening: Human Perception and Foundation Model Representations of Human-Composed and AI-Generated Music</title>
+                <pages>379-387</pages>
+                <doi>10.5281/zenodo.25466111</doi>
+            </publ>
+            <publ>
+                <author>Hayato Yagi</author>
+                <author>Shinnosuke Takamichi</author>
+                <author>Rin Sato</author>
+                <author>Keitaro Tanaka</author>
+                <author>Shigeo Morishima</author>
+                <title>Do Music Foundation Models Embed Pitch in Helical Structure?</title>
+                <pages>388-394</pages>
+                <doi>10.5281/zenodo.25466117</doi>
+            </publ>
+            <publ>
+                <author>Xinlu Liu</author>
+                <author>Huibin Lin</author>
+                <author>Weixing Wei</author>
+                <author>Zhenhai Yan</author>
+                <title>Beyond Dry References: Learning Relative Audio Effects Representations via Contrastive Distance Learning</title>
+                <pages>395-402</pages>
+                <doi>10.5281/zenodo.25466121</doi>
+            </publ>
+            <publ>
+                <author>Aneeka Azmat</author>
+                <author>Li Su</author>
+                <author>ChengHsin Hsu</author>
+                <title>Stem-Specialized Multi-Gate Mixture-of-Experts for Joint Music Structure Analysis</title>
+                <pages>403-410</pages>
+                <doi>10.5281/zenodo.25466125</doi>
+            </publ>
+            <publ>
+                <author>Penghao He</author>
+                <author>Xiankexin Luo</author>
+                <author>Wei Li</author>
+                <title>Live Music Denoising with Authentic Live Data and Track-Editing-Guided Semi-Supervised Learning</title>
+                <pages>411-418</pages>
+                <doi>10.5281/zenodo.25466130</doi>
+            </publ>
+            <publ>
+                <author>Ming Cheng</author>
+                <author>Yung-Chuan Chang</author>
+                <author>Chien-Chang Yang</author>
+                <author>Li Su</author>
+                <title>Digital Existence as Ontological Intervention: Backstage Networks in Postwar Taiwanese Popular Music</title>
+                <pages>419-426</pages>
+                <doi>10.5281/zenodo.25466135</doi>
+            </publ>
+            <publ>
+                <author>Sangheon Park</author>
+                <author>Seonguk Ju</author>
+                <author>Suin Chung</author>
+                <author>Danbinaerin Han</author>
+                <author>Dasaem Jeong</author>
+                <title>Frame-Level Pansori Mode Classification with Complementary Audio Representations</title>
+                <pages>427-434</pages>
+                <doi>10.5281/zenodo.25466137</doi>
+            </publ>
+            <publ>
+                <author>Antonio Hidalgo-Centeno</author>
+                <author>Carlos Penarrubia</author>
+                <author>Jose J. Valero-Mas</author>
+                <title>On the use of Pre-trained Audio Encoders for Audio-to-Score Music Transcription</title>
+                <pages>437-445</pages>
+                <doi>10.5281/zenodo.25466139</doi>
+            </publ>
+            <publ>
+                <author>Dmitrii Gavrilev</author>
+                <author>Ilya Borovik</author>
+                <author>Vladimir Viro</author>
+                <title>Integrating Contextual Embeddings into Evaluation of Expressive MIDI Piano Performances</title>
+                <pages>446-453</pages>
+                <doi>10.5281/zenodo.25466141</doi>
+            </publ>
+            <publ>
+                <author>Bánk Juhász</author>
+                <author>Gerhard Widmer</author>
+                <author>Jan Schlüter</author>
+                <title>Beat This! Live - Online Beat and Downbeat Tracking by Predicting the Future</title>
+                <pages>454-460</pages>
+                <doi>10.5281/zenodo.25466147</doi>
+            </publ>
+            <publ>
+                <author>Maximos Kaliakatsos-Papakostas</author>
+                <author>Dimos Makris</author>
+                <author>Konstantinos-Theodoros Tsamis</author>
+                <author>Konstantinos Soiledis</author>
+                <author>Vassilis Katsouros</author>
+                <title>Latent Trace Guidance for Generative Control Without Disentangled Data in Symbolic Melodic Harmonization</title>
+                <pages>461-468</pages>
+                <doi>10.5281/zenodo.25466149</doi>
+            </publ>
+            <publ>
+                <author>Marco Pasini</author>
+                <author>Javier Nistal</author>
+                <author>Mathias R. Bjare</author>
+                <author>Stefan Lattner</author>
+                <author>György Fazekas</author>
+                <title>LiveBand: Live Accompaniment Generation in the Audio Domain</title>
+                <pages>469-477</pages>
+                <doi>10.5281/zenodo.25466155</doi>
+            </publ>
+            <publ>
+                <author>Patrice Thibaud</author>
+                <author>Louis Bigo</author>
+                <author>Mathieu Giraud</author>
+                <author>Yann Teytaut</author>
+                <title>Soft Late-Fusion Alignment and Pattern-Based Performance Analysis of Early 20th-Century Solo Flute Music</title>
+                <pages>478-485</pages>
+                <doi>10.5281/zenodo.25466161</doi>
+            </publ>
+            <publ>
+                <author>Riccardo Simionato</author>
+                <author>Louis Bigo</author>
+                <title>Playability-Aware Audio-to-Tablature Guitar Transcription via Diffusion Models</title>
+                <pages>486-493</pages>
+                <doi>10.5281/zenodo.25466166</doi>
+            </publ>
+            <publ>
+                <author>Anıl Tuncel</author>
+                <title>OudTabs: An Interactive Microtonal Tablature Platform for Cross-Tradition Oud Repertoires</title>
+                <pages>494-501</pages>
+                <doi>10.5281/zenodo.25466170</doi>
+            </publ>
+            <publ>
+                <author>Carlos Penarrubia</author>
+                <author>Danbinaerin Han</author>
+                <author>Dasaem Jeong</author>
+                <author>Jose J. Valero-Mas</author>
+                <title>Full-page Recognition of Handwritten Jeongganbo music scores: Dataset and Approach</title>
+                <pages>502-509</pages>
+                <doi>10.5281/zenodo.25466172</doi>
+            </publ>
+            <publ>
+                <author>Ananth Venkatesh</author>
+                <author>Elaine Chew</author>
+                <title>Physiology-Driven Music Retrieval Using Contrastive Learning</title>
+                <pages>510-518</pages>
+                <doi>10.5281/zenodo.25466176</doi>
+            </publ>
+            <publ>
+                <author>Zixun Guo</author>
+                <author>Simon Dixon</author>
+                <title>Equivariant Music Transformer</title>
+                <pages>521-528</pages>
+                <doi>10.5281/zenodo.25466179</doi>
+            </publ>
+            <publ>
+                <author>George Sioros</author>
+                <title>Long, Short, and In Between: Non-Isochronous Models of Timing in Balkan Song Performances</title>
+                <pages>529-535</pages>
+                <doi>10.5281/zenodo.25466185</doi>
+            </publ>
+            <publ>
+                <author>R. Oguz Araz</author>
+                <author>Joan Serrà</author>
+                <author>Yuki Mitsufuji</author>
+                <author>Xavier Serra</author>
+                <author>Dmitry Bogdanov</author>
+                <title>Unified Music Identification for Tracks and Versions</title>
+                <pages>536-543</pages>
+                <doi>10.5281/zenodo.25466189</doi>
+            </publ>
+            <publ>
+                <author>Alejandro Galan-Cuenca</author>
+                <author>Juan P. Martinez-Esteso</author>
+                <author>Carlos Pérez-Sancho</author>
+                <author>Francisco J. Castellanos</author>
+                <author>Antonio Javier Gallego</author>
+                <title>When AI Annotates First: Measuring Its Impact on Music Score Labeling</title>
+                <pages>544-551</pages>
+                <doi>10.5281/zenodo.25466197</doi>
+            </publ>
+            <publ>
+                <author>Yiwei Ding</author>
+                <author>Yannik Venohr</author>
+                <author>Sebastian Strahl</author>
+                <author>Meinard Müller</author>
+                <author>Christof Weiß</author>
+                <title>Revisiting Two-Stage Audio Chord Recognition in the Deep-Learning Era: Leveraging Multi-Pitch Estimation and Symbolic Pretraining</title>
+                <pages>552-560</pages>
+                <doi>10.5281/zenodo.25466204</doi>
+            </publ>
+            <publ>
+                <author>Paraskevas Stamatiadis</author>
+                <author>Bernardo V. Miranda</author>
+                <author>Clémentine Berger</author>
+                <author>Gaël Richard</author>
+                <author>Mathieu Fontaine</author>
+                <author>Slim Essid</author>
+                <title>The Internet Archive Music Dataset</title>
+                <pages>561-569</pages>
+                <doi>10.5281/zenodo.25466212</doi>
+            </publ>
+            <publ>
+                <author>Yannik Venohr</author>
+                <author>Christof Weiß</author>
+                <title>Robust Instrument-Agnostic Music Transcription for Western Classical Music</title>
+                <pages>570-578</pages>
+                <doi>10.5281/zenodo.25466218</doi>
+            </publ>
+            <publ>
+                <author>Subeen Kim</author>
+                <author>Eunsik Shin</author>
+                <author>Woojae Cho</author>
+                <author>Kyogu Lee</author>
+                <title>"I Just Kept Clicking Until It Hit": Exploring Virtual Instrument Search behavior and Challenges Across User Groups</title>
+                <pages>579-586</pages>
+                <doi>10.5281/zenodo.25466222</doi>
+            </publ>
+            <publ>
+                <author>Mathias Rose Bjare</author>
+                <author>Augustin Bouquillard</author>
+                <author>Giorgia Cantisani</author>
+                <author>Seung-Goo Kim</author>
+                <author>Stefan Lattner</author>
+                <author>Gerhard Widmer</author>
+                <title>MEX: The Musical Expectation Benchmark Suite</title>
+                <pages>587-595</pages>
+                <doi>10.5281/zenodo.25466228</doi>
+            </publ>
+            <publ>
+                <author>Jinjie Shi</author>
+                <author>Wei Hua</author>
+                <author>Kunzhu Xie</author>
+                <author>Make Li</author>
+                <author>Yuchen Liu</author>
+                <author>Joshua Reiss</author>
+                <title>Understanding Automatic Mixing: A Subtask-Oriented Analysis of Two-Stage Mixing System</title>
+                <pages>596-601</pages>
+                <doi>10.5281/zenodo.25466230</doi>
+            </publ>
+            <publ>
+                <author>Pouya Mohseni</author>
+                <author>Bagher BabaAli</author>
+                <author>Ichiro Fujinaga</author>
+                <title>Adapting Music Foundation Models to Iranian Classical Music</title>
+                <pages>605-612</pages>
+                <doi>10.5281/zenodo.25466234</doi>
+            </publ>
+            <publ>
+                <author>Finlay Miller</author>
+                <author>Sageev Oore</author>
+                <author>Chandramouli Sastry</author>
+                <author>Marvin da Silva</author>
+                <author>Sri Harsha Dumpala</author>
+                <author>Dani Oore</author>
+                <author>Scott Lowe</author>
+                <title>SmartLooper: a Framework for Personalized Human-AI Musical Improvisation</title>
+                <pages>613-621</pages>
+                <doi>10.5281/zenodo.25466240</doi>
+            </publ>
+            <publ>
+                <author>Patrick O'Reilly</author>
+                <author>Saumya Pailwan</author>
+                <author>Annie Chu</author>
+                <author>Jason Smith</author>
+                <author>Bryan Pardo</author>
+                <title>D-Composer: Language Modeling for Simultaneous Drum Transcription and Sound Event Decomposition</title>
+                <pages>622-630</pages>
+                <doi>10.5281/zenodo.25466247</doi>
+            </publ>
+            <publ>
+                <author>Sarah Nabi</author>
+                <author>Nabarun Goswami</author>
+                <author>Philippe Esling</author>
+                <author>Geoffroy Peeters</author>
+                <author>Frédéric Bevilacqua</author>
+                <author>Tatsuya Harada</author>
+                <title>CoALa: A Plugin Model for Controlling Audio Latents</title>
+                <pages>631-638</pages>
+                <doi>10.5281/zenodo.25466251</doi>
+            </publ>
+            <publ>
+                <author>Jinwen Zhou</author>
+                <author>Huan Zhang</author>
+                <author>Weixi Zhai</author>
+                <author>Jinhua Liang</author>
+                <author>Aidan O. T. Hogg</author>
+                <author>Simon Dixon</author>
+                <title>MAJEPPA: Morphing and Assessing in a Unified Piano Performance Space</title>
+                <pages>639-647</pages>
+                <doi>10.5281/zenodo.25466257</doi>
+            </publ>
+            <publ>
+                <author>Adi Silberschein</author>
+                <author>Megan Wei</author>
+                <author>Tamar Rott Shaham</author>
+                <title>Harmonic Representations in Symbolic Music Transformers are Localized and Controllable</title>
+                <pages>648-656</pages>
+                <doi>10.5281/zenodo.25466265</doi>
+            </publ>
+            <publ>
+                <author>Emmanouil Karystinaios</author>
+                <author>Johannes Hentschel</author>
+                <author>Markus Neuwirth</author>
+                <author>Gerhard Widmer</author>
+                <title>From Prediction to Collaboration: Interactive Symbolic Music Analysis</title>
+                <pages>657-664</pages>
+                <doi>10.5281/zenodo.25466273</doi>
+            </publ>
+            <publ>
+                <author>Eleanor Row</author>
+                <author>György Fazekas</author>
+                <title>A First Benchmark and Metric for Evaluating Polyphony in Symbolic Music using Voice Independence</title>
+                <pages>665-672</pages>
+                <doi>10.5281/zenodo.25466277</doi>
+            </publ>
+            <publ>
+                <author>Saeyeon Hwang</author>
+                <author>Kyungsu Kim</author>
+                <author>Kyogu Lee</author>
+                <title>CapCyCin: Improving Music Captioning through Cycle-Consistent Music–Text Alignment</title>
+                <pages>673-680</pages>
+                <doi>10.5281/zenodo.25466283</doi>
+            </publ>
+            <publ>
+                <author>Leo Schmidt-Traub</author>
+                <author>Frederic Berdoz</author>
+                <author>Luca A. Lanzendörfer</author>
+                <author>Roger Wattenhofer</author>
+                <title>Geometric Iterative Retrieval for Neural Audio Codec Resynthesis</title>
+                <pages>681-688</pages>
+                <doi>10.5281/zenodo.25466285</doi>
+            </publ>
+            <publ>
+                <author>Drew Edwards</author>
+                <author>Akira Maezawa</author>
+                <author>Simon Dixon</author>
+                <title>Learning Jazz Pianist Style with Cross-Attention Conditioning</title>
+                <pages>691-698</pages>
+                <doi>10.5281/zenodo.25466289</doi>
+            </publ>
+            <publ>
+                <author>Yusong Wu</author>
+                <author>Mason Wang</author>
+                <author>Heidi Lei</author>
+                <author>Stephen Brade</author>
+                <author>Lancelot Blanchard</author>
+                <author>Shih-Lun Wu</author>
+                <author>Aaron Courville</author>
+                <author>Anna Huang</author>
+                <title>Streaming Generation for Music Accompaniment</title>
+                <pages>699-706</pages>
+                <doi>10.5281/zenodo.25466291</doi>
+            </publ>
+            <publ>
+                <author>Junda Wu</author>
+                <author>Boyang Wang</author>
+                <author>Xunyi Jiang</author>
+                <author>Aditya Yadavalli</author>
+                <author>Ziyu Wang</author>
+                <author>Qianqi Yan</author>
+                <author>Hongyi Wen</author>
+                <author>Julian McAuley</author>
+                <title>SymSkill: Skill Graph for Symbolic Music Understanding</title>
+                <pages>707-713</pages>
+                <doi>10.5281/zenodo.25466298</doi>
+            </publ>
+            <publ>
+                <author>Akshaj Gupta</author>
+                <author>Hwi Joo Park</author>
+                <author>Andrea Guzman</author>
+                <author>Shamak Gowda</author>
+                <author>Samhita Konduri</author>
+                <author>Jiachen Lian</author>
+                <author>Robin Netzorg</author>
+                <author>Gopala Anumanchipalli</author>
+                <title>TART: A Modular Tool For Technique-Aware Audio-To-Tablature Guitar Transcription</title>
+                <pages>714-721</pages>
+                <doi>10.5281/zenodo.25466304</doi>
+            </publ>
+            <publ>
+                <author>David Braun</author>
+                <author>Adam Finkelstein</author>
+                <title>PEACE: Joint Embeddings of DSP Effects Code and Audio</title>
+                <pages>722-731</pages>
+                <doi>10.5281/zenodo.25466307</doi>
+            </publ>
+            <publ>
+                <author>Shih-Lun Wu</author>
+                <author>Dave Carlton</author>
+                <author>Ryan Miyakawa</author>
+                <author>Yoon Kim</author>
+                <author>Chris Donahue</author>
+                <author>Cheng-Zhi Anna Huang</author>
+                <title>MIDI-LLM: Improving Text-to-MIDI Music Generation via Adapting Large Language Models</title>
+                <pages>732-739</pages>
+                <doi>10.5281/zenodo.25466311</doi>
+            </publ>
+            <publ>
+                <author>Yash Vishe</author>
+                <author>Eric Xue</author>
+                <author>Xunyi Jiang</author>
+                <author>Zachary Novack</author>
+                <author>Junda Wu</author>
+                <author>Julian McAuley</author>
+                <author>Xin Xu</author>
+                <title>Evaluating Music Context Preservation: A Multi-Facet Framework for Music Editing Systems</title>
+                <pages>740-748</pages>
+                <doi>10.5281/zenodo.25466317</doi>
+            </publ>
+            <publ>
+                <author>Haven Kim</author>
+                <author>Yupeng Hou</author>
+                <author>Julian McAuley</author>
+                <title>FusID: Modality-Fused Semantic IDs for Generative Music Recommendation</title>
+                <pages>749-756</pages>
+                <doi>10.5281/zenodo.25466323</doi>
+            </publ>
+            <publ>
+                <author>Xuran Zhou</author>
+                <author>Xunyi Jiang</author>
+                <author>Churan Zhi</author>
+                <author>Junda Wu</author>
+                <author>Julian McAuley</author>
+                <title>MixWeaver: Stem-Aware Automatic DJ Transition Generation via Structured Discrete Optimization</title>
+                <pages>757-764</pages>
+                <doi>10.5281/zenodo.25466325</doi>
+            </publ>
+            <publ>
+                <author>Baotong Tian</author>
+                <author>Cynthia Lu</author>
+                <author>Vincent K.M. Cheung</author>
+                <author>Ting-Kang Wang</author>
+                <author>Jonathan Churchill</author>
+                <author>Zhiyao Duan</author>
+                <title>VIOLET: High-Fidelity Violin Synthesis with Techniques and Dynamics</title>
+                <pages>765-773</pages>
+                <doi>10.5281/zenodo.25466327</doi>
+            </publ>
+            <publ>
+                <author>Seonguk Ju</author>
+                <author>Seola Cho</author>
+                <author>Suin Chung</author>
+                <author>Danbinaerin Han</author>
+                <author>Dasaem Jeong</author>
+                <title>Pitch Contour Tokenization using VQ-VAE and Its Application on Korean Traditional Music Analysis</title>
+                <pages>777-784</pages>
+                <doi>10.5281/zenodo.25466330</doi>
+            </publ>
+            <publ>
+                <author>Ting-Kang Wang</author>
+                <author>Vincent K.M. Cheung</author>
+                <author>Nan-Tien Lai</author>
+                <author>Li Su</author>
+                <title>VioTech: Frame-Level Violin Playing Technique Detection with Multi-Scale Mixture-of-Experts</title>
+                <pages>785-792</pages>
+                <doi>10.5281/zenodo.25466333</doi>
+            </publ>
+            <publ>
+                <author>Sein Lee</author>
+                <author>Jiyun Park</author>
+                <author>Juhan Nam</author>
+                <title>STRAdi: Real-Time Violin Transcription for Score Following</title>
+                <pages>793-801</pages>
+                <doi>10.5281/zenodo.25466337</doi>
+            </publ>
+            <publ>
+                <author>Dasol Lee</author>
+                <author>Minhee Lee</author>
+                <author>Seonguk Ju</author>
+                <author>Daewoong Kim</author>
+                <author>Harin Lee</author>
+                <author>Dasaem Jeong</author>
+                <title>Measuring Cross-Cultural Style Diffusion Through Era Classification: US and Korean Popular Music</title>
+                <pages>802-809</pages>
+                <doi>10.5281/zenodo.25466342</doi>
+            </publ>
+            <publ>
+                <author>Tristan Wu</author>
+                <author>Daniel Chin</author>
+                <author>Junan Zhang</author>
+                <author>Junyan Jiang</author>
+                <author>Yansen Jing</author>
+                <author>Gus Xia</author>
+                <title>DDSynth-RL: Audio Synthesizer Inversion via Discrete Diffusion with Reinforcement Learning</title>
+                <pages>810-817</pages>
+                <doi>10.5281/zenodo.25466345</doi>
+            </publ>
+            <publ>
+                <author>Rajeev Rajan</author>
+                <author>Kevin Benty</author>
+                <author>Athul Joe Joseph Palliparambil</author>
+                <title>Interpretable Inverse Acoustic Modeling of Percussion via Physics-Guided Spectral Decomposition</title>
+                <pages>818-825</pages>
+                <doi>10.5281/zenodo.25466347</doi>
+            </publ>
+            <publ>
+                <author>Raynaldi Lalang</author>
+                <author>Kazuyoshi Yoshii</author>
+                <title>End-to-End Motif Discovery for Symbolic Polyphonic Music via Differentiable Label Propagation on Note-Pair Graphs</title>
+                <pages>826-833</pages>
+                <doi>10.5281/zenodo.25466352</doi>
+            </publ>
+            <publ>
+                <author>Joonhyung Bae</author>
+                <author>Juhan Nam</author>
+                <title>Pianoid: 3D Pianist Body Motion Generation from MIDI</title>
+                <pages>834-841</pages>
+                <doi>10.5281/zenodo.25466360</doi>
+            </publ>
+            <publ>
+                <author>Yuan-Chiao Cheng</author>
+                <author>Jui-Te Wu</author>
+                <author>Brian Chen</author>
+                <author>Yen-Tung Yeh</author>
+                <author>Yu-Hua Chen</author>
+                <author>Yi-Hsuan Yang</author>
+                <title>StemFX: Learning Mixing Style Representations via Autoregressive FX Chain Prediction on Source-Separated Stems</title>
+                <pages>842-849</pages>
+                <doi>10.5281/zenodo.25466367</doi>
+            </publ>
+            <publ>
+                <author>Chen Feng Tsai</author>
+                <author>Mi-Yen Yeh</author>
+                <title>Mitigating Structural Collapse in Multi-Codebook Autoregressive Music Generation via Structure-Aware Scheduled Sampling</title>
+                <pages>850-857</pages>
+                <doi>10.5281/zenodo.25466369</doi>
+            </publ>
+            <publ>
+                <author>Maral Ebrahimzadeh</author>
+                <author>Gilberto Bernardes</author>
+                <author>Sebastian Stober</author>
+                <title>Emergent Tonal Structure in Learned Chord Embeddings and Its Relation to Tonal Tension</title>
+                <pages>861-868</pages>
+                <doi>10.5281/zenodo.25466371</doi>
+            </publ>
+            <publ>
+                <author>Adithi Shankar</author>
+                <author>Gopika Krishnan</author>
+                <author>Gloria Haro</author>
+                <author>Xavier Serra</author>
+                <author>Martín Rocamora</author>
+                <title>MambaVoice: Lightweight Audiovisual Singing Voice Separation via a Hybrid Mamba-Transformer Model</title>
+                <pages>869-876</pages>
+                <doi>10.5281/zenodo.25466375</doi>
+            </publ>
+            <publ>
+                <author>Pablo Alonso-Jiménez</author>
+                <author>Xavier Lizarraga-Seijas</author>
+                <author>Xavier Serra</author>
+                <author>Dmitry Bogdanov</author>
+                <title>AllMusicCaps: Album Reviews as Complementary Supervision for Music CLAP</title>
+                <pages>877-884</pages>
+                <doi>10.5281/zenodo.25466379</doi>
+            </publ>
+            <publ>
+                <author>Xinyi Guan</author>
+                <author>Edward T. R. Hall</author>
+                <author>Zeng Ren</author>
+                <author>Marina Borsodi-Benson</author>
+                <author>Claire Pelofi</author>
+                <author>Martin Rohrmeier</author>
+                <title>Comparing Compression-Based Models of Similarity in Jazz Harmonic Progressions</title>
+                <pages>885-893</pages>
+                <doi>10.5281/zenodo.25466383</doi>
+            </publ>
+            <publ>
+                <author>Hewei Gao</author>
+                <author>Tim Beyer</author>
+                <author>Xiaoxuan Wang</author>
+                <author>Martin Rohrmeier</author>
+                <title>RNGen: A Large Language Model Approach to Roman Numeral Analysis Toward Explainable Harmonic Analysis</title>
+                <pages>894-900</pages>
+                <doi>10.5281/zenodo.25466385</doi>
+            </publ>
+            <publ>
+                <author>Marco Pasini</author>
+                <author>Javier Nistal</author>
+                <author>Cyran Aouameur</author>
+                <author>Stefan Lattner</author>
+                <author>György Fazekas</author>
+                <title>AudioCodex: Streaming Autoencoders for Live Audio</title>
+                <pages>901-910</pages>
+                <doi>10.5281/zenodo.25466388</doi>
+            </publ>
+            <publ>
+                <author>Emile Dugelay</author>
+                <author>Thomas Barand</author>
+                <author>Aurélien Laouar</author>
+                <author>Baptiste Campeas</author>
+                <author>Darius Afchar</author>
+                <author>Romain Hennequin</author>
+                <title>Improved Robustness in AI-Generated Music Detection</title>
+                <pages>911-918</pages>
+                <doi>10.5281/zenodo.25466392</doi>
+            </publ>
+            <publ>
+                <author>Markus Radke</author>
+                <author>Steffen Lepa</author>
+                <title>"More than words": Genre-Discriminating Lyrical Patterns in Anglophone German Popular Music</title>
+                <pages>919-927</pages>
+                <doi>10.5281/zenodo.25466394</doi>
+            </publ>
+            <publ>
+                <author>Carlos Vaquero Patricio</author>
+                <author>Álvaro Torrente</author>
+                <title>Recovering Affective Signals in Baroque Opera: A Comparative Evaluation of Human and LLM Annotation</title>
+                <pages>928-934</pages>
+                <doi>10.5281/zenodo.25466396</doi>
+            </publ>
+            <publ>
+                <author>Varvara Papazoglou</author>
+                <author>Robert Gaizauskas</author>
+                <author>Alexandros Stamatiadis</author>
+                <title>Human Performance in Lyric Topic Classification: Evaluation and Implications</title>
+                <pages>935-942</pages>
+                <doi>10.5281/zenodo.25466400</doi>
+            </publ>
+            <publ>
+                <author>Joann Ching</author>
+                <author>Gerhard Widmer</author>
+                <title>Learning to Predict Performance-induced Emotion Differences in Classical Piano Music</title>
+                <pages>945-952</pages>
+                <doi>10.5281/zenodo.25466406</doi>
+            </publ>
+            <publ>
+                <author>Yisu Zong</author>
+                <author>Jinjie Shi</author>
+                <author>Joshua Reiss</author>
+                <title>Diff2Mix: Controllable Music Mixing via Diffusion Models and Differentiable Audio Effects</title>
+                <pages>953-960</pages>
+                <doi>10.5281/zenodo.25466408</doi>
+            </publ>
+            <publ>
+                <author>Jiarui Li</author>
+                <author>Mark Liberman</author>
+                <title>Cyclic Attractors in Iterated LLM-Based Symbolic Music Style Transfer</title>
+                <pages>961-968</pages>
+                <doi>10.5281/zenodo.25466412</doi>
+            </publ>
+            <publ>
+                <author>Marina Borsodi-Benson</author>
+                <author>Martin Rohrmeier</author>
+                <title>Inferring Implied Harmonies through Voice Leading in Monophonic Instrumental Music Using Graph-Based Methods</title>
+                <pages>969-975</pages>
+                <doi>10.5281/zenodo.25466415</doi>
+            </publ>
+            <publ>
+                <author>Tobias Hornbogen</author>
+                <author>Josef Valentin</author>
+                <title>Measure for Measure: Reliable Evaluation and a New State of the Art for Full-Page Optical Music Recognition</title>
+                <pages>976-983</pages>
+                <doi>10.5281/zenodo.25466419</doi>
+            </publ>
+            <publ>
+                <author>Angelos-Nikolaos Kanatas</author>
+                <author>Yuexuan Kong</author>
+                <author>Pablo Alonso-Jiménez</author>
+                <author>Xavier Serra</author>
+                <author>Dmitry Bogdanov</author>
+                <title>What Makes a Good Layer? Assessing the Layer-Wise Intrinsic Properties of Music Foundation Models</title>
+                <pages>984-994</pages>
+                <doi>10.5281/zenodo.25466422</doi>
+            </publ>
+            <publ>
+                <author>Rui Yang</author>
+                <author>Mathieu Giraud</author>
+                <author>Florence Levé</author>
+                <title>A Cross-Cultural Dataset of Instrumental Difficulty for Woodwinds and Strings</title>
+                <pages>995-1003</pages>
+                <doi>10.5281/zenodo.25466425</doi>
+            </publ>
+            <publ>
+                <author>François Rigaud</author>
+                <author>Gabriel Meseguer Brocal</author>
+                <author>Benjamin Martin</author>
+                <author>Romain Hennequin</author>
+                <title>Detection of AI-Generated Stems Within Hybrid Human-AI Music</title>
+                <pages>1004-1011</pages>
+                <doi>10.5281/zenodo.25466429</doi>
+            </publ>
+            <publ>
+                <author>Arhan Vohra</author>
+                <author>Choenden Kyirong</author>
+                <author>Laura Ibañez</author>
+                <author>Martín Rocamora</author>
+                <title>Ghost In The Encoder: Decodable Artist Identity Representations In Lyrics-To-Song Generation</title>
+                <pages>1012-1019</pages>
+                <doi>10.5281/zenodo.25466431</doi>
+            </publ>
+            <publ>
+                <author>Yan-Martin Tamm</author>
+                <author>Anna Aljanaki</author>
+                <title>Exploring Musical Taste : Analyzing User Content Preferences through Attention Mechanisms</title>
+                <pages>1020-1027</pages>
+                <doi>10.5281/zenodo.25466433</doi>
+            </publ>
+            <publ>
+                <author>Wei-Han Hsu</author>
+                <author>Chih-Cheng Chang</author>
+                <author>Bo-Yu Chen</author>
+                <author>Li Su</author>
+                <author>Yi-Hsuan Yang</author>
+                <title>Separate-and-Detect: Unified Drum Transcription and Stem Generation via Latent Diffusion</title>
+                <pages>1031-1038</pages>
+                <doi>10.5281/zenodo.25466437</doi>
+            </publ>
+            <publ>
+                <author>Berihu Yohannes Tesfay</author>
+                <author>Cheng-Hsin Hsu</author>
+                <author>Samuel Redie Fishatsion</author>
+                <author>Li Su</author>
+                <title>Investigating Ethiopian Kiñit in Secular Music: A Self-Supervised Learning and Computational Analysis</title>
+                <pages>1039-1046</pages>
+                <doi>10.5281/zenodo.25466441</doi>
+            </publ>
+            <publ>
+                <author>Dongmin Kim</author>
+                <author>Brian Liu</author>
+                <author>Jose J. Valero-Mas</author>
+                <author>Dasaem Jeong</author>
+                <title>A Dataset and Benchmark for Optical Music Recognition of String Quartet Scores</title>
+                <pages>1047-1054</pages>
+                <doi>10.5281/zenodo.25466445</doi>
+            </publ>
+            <publ>
+                <author>Yuta Kusaka</author>
+                <author>Akira Maezawa</author>
+                <title>Low-Latency Real-Time Automatic Music Transcription with Band-Split RNN and Temporal Lookahead</title>
+                <pages>1055-1062</pages>
+                <doi>10.5281/zenodo.25466448</doi>
+            </publ>
+            <publ>
+                <author>William T. Botticelli-Wells</author>
+                <author>Manuel Anglada-Tort</author>
+                <author>Elif Celen</author>
+                <author>Rena Far</author>
+                <author>Harin Lee</author>
+                <author>Peter M. C. Harrison</author>
+                <author>Nori Jacoby</author>
+                <title>GlobalTap: Globally Diverse Beat Tracking Benchmark via Crowdsourced Tapping</title>
+                <pages>1063-1071</pages>
+                <doi>10.5281/zenodo.25466450</doi>
+            </publ>
+            <publ>
+                <author>Xuzheng He</author>
+                <author>Nan Nan</author>
+                <author>Zhilin Wang</author>
+                <author>Ziyue Kang</author>
+                <author>Zhuoru Mo</author>
+                <author>Ao Li</author>
+                <author>Yu Pan</author>
+                <author>Xiaobing Li</author>
+                <author>Feng Yu</author>
+                <author>Xiaohong Guan</author>
+                <title>SymphonyGen: 3D Hierarchical Orchestral Generation with Controllable Harmony Skeleton</title>
+                <pages>1072-1079</pages>
+                <doi>10.5281/zenodo.25466459</doi>
+            </publ>
+            <publ>
+                <author>Wei-Jaw Lee</author>
+                <author>Hsuan-Yu Yeh</author>
+                <author>Ting-Yi Hu</author>
+                <author>Chih-Pin Tan</author>
+                <author>Fang-Duo Tsai</author>
+                <author>Yi-Hsuan Yang</author>
+                <title>MPEcho: A Melody and Phoneme-Aware Generative Framework for Controllable Cover Song Generation</title>
+                <pages>1080-1087</pages>
+                <doi>10.5281/zenodo.25466461</doi>
+            </publ>
+            <publ>
+                <author>Joonhyung Bae</author>
+                <author>Dawon Park</author>
+                <author>Taegyun Kwon</author>
+                <author>Yoon-Seok Choi</author>
+                <author>Hyeon Hur</author>
+                <author>Satoshi Obata</author>
+                <author>Shigeru Kai</author>
+                <author>Yohei Wada</author>
+                <author>Yu Takahashi</author>
+                <author>Akira Maezawa</author>
+                <author>Jaebum Park</author>
+                <author>Jonghwa Park</author>
+                <author>Juhan Nam</author>
+                <title>SKY-Piano: A Multimodal Piano Performance Dataset</title>
+                <pages>1088-1095</pages>
+                <doi>10.5281/zenodo.25466467</doi>
+            </publ>
+            <publ>
+                <author>Zhanhong He</author>
+                <author>Hanyu Meng</author>
+                <author>David (Defeng) Huang</author>
+                <author>Roberto Togneri</author>
+                <title>Beyond Piano: Cross-Instrument MIDI Velocity Estimation via Differentiable SoundFont Proxies</title>
+                <pages>1096-1103</pages>
+                <doi>10.5281/zenodo.25466471</doi>
+            </publ>
+            <publ>
+                <author>Peter Traver</author>
+                <author>Layth Sidiq</author>
+                <author>Robert Rowe</author>
+                <author>Andrew J. Eisenberg</author>
+                <title>An Open Corpus for Arabic Maqam Recognition</title>
+                <pages>1104-1111</pages>
+                <doi>10.5281/zenodo.25466478</doi>
+            </publ>
+            <publ>
+                <author>Aanya Pratapneni</author>
+                <author>Alice Yuan</author>
+                <author>TJ Tsai</author>
+                <title>Estimating the Reliability of Dynamic Time Warping Alignments Using Circumstantial Evidence</title>
+                <pages>1115-1122</pages>
+                <doi>10.5281/zenodo.25466482</doi>
+            </publ>
+            <publ>
+                <author>Michal Švento</author>
+                <author>Eloi Moliner</author>
+                <author>Valtteri Kallinen</author>
+                <author>Lauri Juvela</author>
+                <author>Vesa Välimäki</author>
+                <author>Pavel Rajmic</author>
+                <title>Music Restoration via Latent Operator Optimization and Diffusion Model Priors</title>
+                <pages>1123-1130</pages>
+                <doi>10.5281/zenodo.25466489</doi>
+            </publ>
+            <publ>
+                <author>Sean Turland</author>
+                <author>Eloi Moliner</author>
+                <author>Vesa Välimäki</author>
+                <title>Music Inpainting with Similarity-Guided Latent Diffusion</title>
+                <pages>1131-1138</pages>
+                <doi>10.5281/zenodo.25466492</doi>
+            </publ>
+            <publ>
+                <author>David López-Ayala</author>
+                <author>Fernando Garcia de la Cruz</author>
+                <author>Pablo Zinemanas</author>
+                <author>Emilio Molina</author>
+                <author>Martín Rocamora</author>
+                <title>Assessing AI-Generated Music Detection in Real-World Broadcast Monitoring</title>
+                <pages>1139-1145</pages>
+                <doi>10.5281/zenodo.25466494</doi>
+            </publ>
+            <publ>
+                <author>Alon Ziv</author>
+                <author>Harel Pogoda</author>
+                <author>Yossi Adi</author>
+                <title>InvFlowFD: Reference-Free and Background-Set-Free Perceptual Music Quality Metric with Flow Matching Inversion</title>
+                <pages>1146-1152</pages>
+                <doi>10.5281/zenodo.25466496</doi>
+            </publ>
+            <publ>
+                <author>Khyam Allami</author>
+                <author>Ibrahim El Khansa</author>
+                <author>Mohammad El Asal</author>
+                <author>Joseph Bakarji</author>
+                <title>Culture-Specific Computational Musicology in Practice: DiArMaqAr (Digital Arabic Maqām Archive)</title>
+                <pages>1153-1160</pages>
+                <doi>10.5281/zenodo.25466502</doi>
+            </publ>
+            <publ>
+                <author>Joseph Bakarji</author>
+                <author>Khyam Allami</author>
+                <author>Mohammad El Asal</author>
+                <author>Dany Abou Jaoude</author>
+                <title>Musicologically Interpretable Deep Learning Framework for Arabic Maqam Identification and Analysis</title>
+                <pages>1161-1167</pages>
+                <doi>10.5281/zenodo.25466508</doi>
+            </publ>
+            <publ>
+                <author>Fernando Garcia de la Cruz</author>
+                <author>David López-Ayala</author>
+                <author>Pablo Zinemanas</author>
+                <author>Emilio Molina</author>
+                <author>Martín Rocamora</author>
+                <title>How Much AI Is in This Track? Quantifying the Proportion of AI-Generated Stems in Hybrid Music Mixtures</title>
+                <pages>1168-1175</pages>
+                <doi>10.5281/zenodo.25466512</doi>
+            </publ>
+            <publ>
+                <author>Megan E. Finch</author>
+                <author>Chris G. Willcocks</author>
+                <author>Mark R. H. Gotham</author>
+                <title>MetaMatch: Reconciling Metadata for Aggregating Music Difficulty Annotations</title>
+                <pages>1176-1182</pages>
+                <doi>10.5281/zenodo.25466516</doi>
+            </publ>
+            <publ>
+                <author>Robert Kihlborg</author>
+                <author>André Holzapfel</author>
+                <author>Jan Schlüter</author>
+                <title>Explore This! Beat and Downbeat Tracking From a Learned Tatum Grid</title>
+                <pages>1183-1190</pages>
+                <doi>10.5281/zenodo.25466518</doi>
+            </publ>
+        </toc>
+    </proceedings>
+</dblpsubmission>

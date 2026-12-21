@@ -1,4 +1,5 @@
 import functools
+import hashlib
 import io
 import json
 import logging
@@ -40,6 +41,49 @@ def _is_online():
 
 class ZenodoApiError(BaseException):
     pass
+
+
+# archives.ismir.net (Mod_Security) answers 406 to the default
+# python-requests User-Agent, and the error page used to be uploaded as the PDF.
+DOWNLOAD_HEADERS = {"User-Agent": "Mozilla/5.0 (compatible; ISMIR-conference-archive)"}
+
+
+def _load_sha256sums():
+    '''Optional checksum list (`shasum -a 256` format) from $ISMIR_SHA256SUMS,
+    keyed by file basename.'''
+    path = os.environ.get("ISMIR_SHA256SUMS")
+    if not path:
+        return None
+    sums = {}
+    with open(path) as fh:
+        for line in fh:
+            if line.strip():
+                digest, name = line.split(None, 1)
+                sums[os.path.basename(name.strip().lstrip('*'))] = digest.lower()
+    return sums
+
+
+def download_verified_pdf(url):
+    '''Download a PDF and refuse anything that is not the expected file.
+
+    Raises ZenodoApiError if the HTTP status is not 200, the body is not a PDF,
+    or (when $ISMIR_SHA256SUMS is set) the SHA-256 is missing or differs.
+    '''
+    res = requests.get(url, headers=DOWNLOAD_HEADERS, timeout=300)
+    if res.status_code != 200:
+        raise ZenodoApiError(f"Download failed ({res.status_code}): {url}")
+    content = res.content
+    if not content.startswith(b'%PDF'):
+        raise ZenodoApiError(f"Not a PDF ({len(content)} bytes): {url}")
+    sums = _load_sha256sums()
+    if sums is not None:
+        basename = os.path.basename(url)
+        digest = hashlib.sha256(content).hexdigest()
+        if basename not in sums:
+            raise ZenodoApiError(f"No checksum listed for {basename}")
+        if digest != sums[basename]:
+            raise ZenodoApiError(f"Checksum mismatch for {basename}: {digest}")
+    return content
 
 
 def verify_token(func):
@@ -111,8 +155,7 @@ def upload_file(zid, filepath, fp=None, stage=DEV):
     basename = os.path.basename(filepath)
     fext = os.path.splitext(filepath)[-1].strip('.')
     if filepath.startswith('http') and fp is None:
-        res = requests.get(filepath)
-        fp = io.BytesIO(res.content)
+        fp = io.BytesIO(download_verified_pdf(filepath))
 
     files = {'file': (basename, fp or open(filepath, 'rb'),
                       'application/{}'.format(fext))}
@@ -204,6 +247,20 @@ def get(zid, stage=DEV):
     if resp.status_code >= 300:
         raise ZenodoApiError(resp.json())
     return resp.json()
+
+
+@verify_token
+def delete_draft(zid, stage=DEV):
+    '''Delete an unpublished deposition (draft). Zenodo refuses this for
+    published records, so it can never remove a minted DOI.'''
+    resp = requests.delete(
+        "{host}/api/deposit/depositions/{zid}"
+        "?access_token={token}".format(zid=zid,
+                                       token=TOKENS[stage],
+                                       host=HOSTS[stage]))
+    if resp.status_code >= 300:
+        raise ZenodoApiError(f"Could not delete draft {zid} ({resp.status_code})")
+    return True
 
 
 @verify_token
